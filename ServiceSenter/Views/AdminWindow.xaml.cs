@@ -445,5 +445,14 @@ namespace ServiceSenter.Views
             decimal total = result.Sum(x => x.Стоимость);
             MessageBox.Show($"Выполненных работ: {result.Count}\nОбщая стоимость: {total:C}", "Итоги отчёта", MessageBoxButton.OK, MessageBoxImage.Information);
         }
+        /// <summary>
+        /// для инфы о программе
+        /// </summary>
+        private void MenuAbout_Click(object sender, RoutedEventArgs e)
+        {
+            AboutWindow aboutWindow = new AboutWindow();
+            aboutWindow.Owner = this;
+            aboutWindow.ShowDialog();
+        }
     }
 }

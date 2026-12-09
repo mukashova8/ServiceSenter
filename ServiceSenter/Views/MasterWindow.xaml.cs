@@ -121,5 +121,15 @@ namespace ServiceSenter.Views
             new LoginWindow(_context).Show();
             this.Close();
         }
+
+        /// <summary>
+        /// для инфы о программе
+        /// </summary>
+        private void MenuAbout_Click(object sender, RoutedEventArgs e)
+        {
+            AboutWindow aboutWindow = new AboutWindow();
+            aboutWindow.Owner = this;
+            aboutWindow.ShowDialog();
+        }
     }
 }
